@@ -37,8 +37,8 @@ All technical project files are organized in Google Drive, including:
 - Orange Data Mining Workflow
 - Power BI Project
 - Final Project Report
-- 👉 [Access Full FashioNest Project Files](https://drive.google.com/drive/folders/1bAYFMcxqUKUgsa_afGMQjfno-2gV736a?usp=sharing)
-
+  
+ 👉 [Access Full FashioNest Project Files](https://drive.google.com/drive/folders/1bAYFMcxqUKUgsa_afGMQjfno-2gV736a?usp=sharing)
 📝 [Full Case Study - Notion](https://app.notion.com/p/FashioNest-3a271c52093f80a284b6e8ffbb0693dd?source=copy_link)
 ---
 
