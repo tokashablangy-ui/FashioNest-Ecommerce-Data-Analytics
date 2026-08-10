@@ -246,6 +246,8 @@ Interactive filters and visualizations allow users to explore the data from diff
 
 > 💡 The dashboard converts complex analytical results into an accessible decision-support tool.
 
+
+
 ---
 ## 💎 Key Business Insights
 
@@ -341,7 +343,8 @@ The following visuals highlight the main technical and analytical components of 
 
 The Entity Relationship Diagram illustrates the main database tables, relationships, keys, and structural design used in the project.
 
-> Add the ERD image here.
+<img width="1346" height="338" alt="image" src="https://github.com/user-attachments/assets/dd7253f6-b343-443c-9099-43094b08bd09" />
+
 
 ---
 
@@ -351,15 +354,19 @@ The Power BI dashboard provides an interactive view of sales, profitability, cus
 
 ### Executive Overview
 
-> Add the Executive Overview screenshot here.
+<img width="1324" height="727" alt="image (14)" src="https://github.com/user-attachments/assets/b5e7397c-8e61-4faf-be0a-9a8362f143f9" />
+
 
 ### Sales by Region
 
-> Add the regional analysis screenshot here.
+<img width="1311" height="740" alt="image (15)" src="https://github.com/user-attachments/assets/d24e3b16-bfff-4049-9815-7963b059bb76" />
+
+
 
 ### Profit by Region and Category
 
-> Add the profitability analysis screenshot here.
+<img width="1318" height="605" alt="image (16)" src="https://github.com/user-attachments/assets/0da72d7d-e409-4065-bd2f-f2147321b3a3" />
+
 
 ---
 
@@ -367,7 +374,8 @@ The Power BI dashboard provides an interactive view of sales, profitability, cus
 
 The Orange workflow was used to explore data distributions, analyze relationships, compare predictive models, and evaluate model performance.
 
-> Add the Orange Data Mining workflow screenshot here.
+<img width="1346" height="338" alt="image" src="https://github.com/user-attachments/assets/2e7abcee-c1ea-4a0a-84b9-ea44eea52013" />
+
 
 ---
 
